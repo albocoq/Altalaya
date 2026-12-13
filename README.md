@@ -38,10 +38,3 @@ A custom mobile app built for Altalaya, a community map of outdoor viewpoints. B
 ### Mark
 
 ![Altalaya icon](/icon.png)
-
-## Run
-
-```bash
-pnpm install
-pnpm start
-```
